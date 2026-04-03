@@ -1,0 +1,13 @@
+# BERT model weights (too large for GitHub)
+bert_tickets/
+bert_tickets_final/
+
+# Saved model pickle
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
