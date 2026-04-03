@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/fatim/Downloads/Tickets_classifier/mlruns/0/7624cfd2e48448adad3080e2b8b4fdf9/artifacts
+end_time: 1775244096507
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7624cfd2e48448adad3080e2b8b4fdf9
+run_name: capable-auk-759
+run_uuid: 7624cfd2e48448adad3080e2b8b4fdf9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1775236350292
+status: 3
+tags: []
+user_id: fatim
